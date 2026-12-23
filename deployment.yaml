@@ -1,3 +1,4 @@
+
 apiVersion: apps/v1
 kind: Deployment
 metadata:
@@ -14,8 +15,20 @@ spec:
         name: mydeploy1
     spec:
       containers:
-      - name: mycontainer
-        image: sounabh/ats-checker:latest
-   # replace with your Docker-image pushed on Dockerhub
-        ports:
-        - containerPort: 3000
+        - name: mycontainer
+          image: sounabh/ats-checker:latest
+          ports:
+            - containerPort: 3000
+
+          env:
+            - name: LLM_PROVIDER
+              value: "gemini"
+
+            - name: GEMINI_MODEL
+              value: "gemini-helium"
+
+            - name: GEMINI_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: ats-checker-secrets
+                  key: GEMINI_API_KEY

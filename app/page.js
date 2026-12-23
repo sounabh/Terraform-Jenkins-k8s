@@ -61,7 +61,7 @@ export default function Home() {
 
   return (
     <main className="container">
-      <h1>ATS Resume Checker</h1>
+      <h1>ATS Resume Checker </h1>
       <p className="subtitle">Upload your resume. No login, nothing stored.</p>
 
       {!result && (
@@ -161,6 +161,10 @@ export default function Home() {
           <button onClick={reset}>Check another resume</button>
         </section>
       )}
+
+       <footer className="footer">
+        Made by <strong>sounabho</strong> | DevOps
+      </footer>
     </main>
   );
 }

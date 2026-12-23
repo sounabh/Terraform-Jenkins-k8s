@@ -83,3 +83,17 @@ button.ghost { background: transparent; color: #4f46e5; border: 1px solid #c7d2f
 ul { margin: 0; padding-left: 20px; line-height: 1.6; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
 .chip { background: #eef2ff; color: #3730a3; padding: 6px 12px; border-radius: 99px; font-size: 0.9rem; }
+
+
+.footer {
+  margin-top: 48px;
+  padding-top: 20px;
+  border-top: 1px solid #e5e7eb;
+  text-align: center;
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+.footer strong {
+  color: #4f46e5;
+}
