@@ -57,7 +57,8 @@ export default function Home() {
     if (inputRef.current) inputRef.current.value = '';
   }
 
-  const scoreColor = (s) => (s >= 75 ? '#16a34a' : s >= 50 ? '#f59e0b' : '#dc2626');
+  // UI only: neo-brutalist colors
+  const scoreColor = (s) => (s >= 75 ? '#00C853' : s >= 50 ? '#FFD600' : '#FF3B30');
 
   return (
     <main className="container">
@@ -162,7 +163,7 @@ export default function Home() {
         </section>
       )}
 
-       <footer className="footer">
+      <footer className="footer">
         Made by <strong>sounabho</strong> | DevOps
       </footer>
     </main>
