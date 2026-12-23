@@ -18,4 +18,4 @@ spec:
         image: sounabh/ats-checker:latest
    # replace with your Docker-image pushed on Dockerhub
         ports:
-        - containerPort: 8080
+        - containerPort: 3000
